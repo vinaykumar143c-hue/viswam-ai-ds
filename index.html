@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI & DS Department - Viswam Engineering College</title>
+    <meta name="description" content="Department of Artificial Intelligence and Data Science at Viswam Engineering College. Exploring the future of technology and data networks.">
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+    <!-- Tailwind CSS without preflight to preserve existing styles -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            corePlugins: {
+                preflight: false,
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#home" class="logo">
+                <img src="logo.png" alt="AI & DS Logo" id="nav-logo">
+                <span>AI & DS Dashboard</span>
+            </a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#hod">HOD Desk</a></li>
+                <li><a href="#subjects">Subjects Tracker</a></li>
+                <li><a href="#notes">Notes Portal</a></li>
+                <li><a href="#papers">Question Papers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <div class="hero-text-content">
+                <h2 class="college-name">Viswam Engineering College (Autonomous)</h2>
+                <h1 class="dept-name">Department of Artificial<br>Intelligence & Data Science</h1>
+                <p class="hero-subtitle">Innovating the future through intelligent algorithms and data ecosystems.</p>
+            </div>
+            
+            <div class="leadership-cards">
+                <div class="leader-card">
+                    <div class="card-icon">🎯</div>
+                    <h3>Chairman</h3>
+                    <p>Sri M. Prabhakar Reddy</p>
+                </div>
+                <div class="leader-card">
+                    <div class="card-icon">🎓</div>
+                    <h3>Principal</h3>
+                    <p>Dr. D. Ramana Reddy</p>
+                </div>
+                <div class="leader-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>Vice Principal</h3>
+                    <p>Dr. T. S. Ghouse Bhasha</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section id="hod" class="hod-desk">
+        <div class="container section-header">
+            <h2>HOD Desk</h2>
+            <div class="header-line"></div>
+            <p>Meet the visionary leading our department towards technological excellence</p>
+        </div>
+        <div class="container hod-content">
+            <div class="hod-image-wrapper">
+                <div class="glow-effect"></div>
+                <!-- Applying lazy loading for better performance -->
+                <img src="hod madam.webp" alt="Dr. V. Hemasree" class="hod-img" loading="lazy">
+                <div class="floating-badge">Visionary Leader</div>
+            </div>
+            <div class="hod-text">
+                <h3>Dr. V. Hemasree – Head of the Department (AI & DS)</h3>
+                <div class="welcome-message">
+                    <p>Welcome to the Department of Artificial Intelligence and Data Science at Viswam Engineering College.</p>
+                    <p>In an era driven by data and automated intelligence, our mission is to empower the next generation of engineers with cutting-edge skills in machine learning, neural networks, and big data analytics. We foster a culture of profound innovation, rigorous research, and holistic student development.</p>
+                    <p>Our comprehensive curriculum is designed to bridge the gap between academic research and industry demands, ensuring that our graduates are well-equipped to tackle global challenges and lead modern technological advancements into the future.</p>
+                </div>
+                <!-- Extra decorative element -->
+                <div class="tech-lines">
+                    <span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- The subjects specific feature requested by user -->
+    <section id="subjects" class="subjects-section">
+        <div class="container section-header">
+            <h2>Academic Curriculum Tracker</h2>
+            <div class="header-line"></div>
+            <p>Explore our comprehensive semester-wise curriculum, access notes and track examination papers.</p>
+        </div>
+        <div class="container accordion-container" id="accordion-container">
+            <!-- Semesters will be dynamically injected via JavaScript -->
+        </div>
+    </section>
+
+    <section id="notes" class="portal-section secondary-banner">
+        <div class="container">
+            <div class="section-header">
+                <h2>IDS - Data Science Notes</h2>
+                <div class="header-line"></div>
+                <p>4th Semester Complete Study Material</p>
+            </div>
+            
+            <div class="notes-grid">
+                <!-- Unit 1 -->
+                <div class="note-card">
+                    <div class="note-icon">📘</div>
+                    <div class="note-content">
+                        <h3>Unit 1</h3>
+                        <p>Data Science Fundamentals</p>
+                    </div>
+                    <div class="note-actions">
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/DATA%20SCIENCE%20Unit-1%20Notes%20(1).pdf?alt=media&token=3de2d6fd-89a4-4c4d-958c-778471e723f7" target="_blank" class="btn btn-outline" title="View Unit 1">View</a>
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/DATA%20SCIENCE%20Unit-1%20Notes%20(1).pdf?alt=media&token=3de2d6fd-89a4-4c4d-958c-778471e723f7" target="_blank" class="btn btn-primary" title="Download Unit 1">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" /></svg>
+                            Download Unit 1
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Unit 2 -->
+                <div class="note-card">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3>Unit 2</h3>
+                        <p>Data Collection & Pre-processing</p>
+                    </div>
+                    <div class="note-actions">
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/data%20science%20unit%202.pdf?alt=media&token=3d09182f-8d13-48b0-8da8-a20ae7920ea5" target="_blank" class="btn btn-outline" title="View Unit 2">View</a>
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/data%20science%20unit%202.pdf?alt=media&token=3d09182f-8d13-48b0-8da8-a20ae7920ea5" target="_blank" class="btn btn-primary" title="Download Unit 2">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" /></svg>
+                            Download Unit 2
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Unit 3 -->
+                <div class="note-card">
+                    <div class="note-icon">📘</div>
+                    <div class="note-content">
+                        <h3>Unit 3</h3>
+                        <p>Exploratory Data Analysis</p>
+                    </div>
+                    <div class="note-actions">
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/Data%20Science%20%20Unit-3%20Notes%20(1).pdf?alt=media&token=74c7adca-bd18-4f89-b7d2-29b16db16f3a" target="_blank" class="btn btn-outline" title="View Unit 3">View</a>
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/Data%20Science%20%20Unit-3%20Notes%20(1).pdf?alt=media&token=74c7adca-bd18-4f89-b7d2-29b16db16f3a" target="_blank" class="btn btn-primary" title="Download Unit 3">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" /></svg>
+                            Download Unit 3
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Unit 4 -->
+                <div class="note-card">
+                    <div class="note-icon">📄</div>
+                    <div class="note-content">
+                        <h3>Unit 4</h3>
+                        <p>Model Building & Evaluation</p>
+                    </div>
+                    <div class="note-actions">
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/Data%20Science%20%20Unit-4%20Notes%20(1).pdf?alt=media&token=634fd5bd-6dc2-46c0-9a12-7fd9c3b23637" target="_blank" class="btn btn-outline" title="View Unit 4">View</a>
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/Data%20Science%20%20Unit-4%20Notes%20(1).pdf?alt=media&token=634fd5bd-6dc2-46c0-9a12-7fd9c3b23637" target="_blank" class="btn btn-primary" title="Download Unit 4">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" /></svg>
+                            Download Unit 4
+                        </a>
+                    </div>
+                </div>
+                
+                <!-- Unit 5 -->
+                <div class="note-card">
+                    <div class="note-icon">📘</div>
+                    <div class="note-content">
+                        <h3>Unit 5</h3>
+                        <p>Advanced Topics & Applications</p>
+                    </div>
+                    <div class="note-actions">
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/Data%20Science%20%20Unit-5%20Notes%20(1).pdf?alt=media&token=c10b3eab-e274-4016-b172-d992196f8b00" target="_blank" class="btn btn-outline" title="View Unit 5">View</a>
+                        <a href="https://firebasestorage.googleapis.com/v0/b/notes-webiste.firebasestorage.app/o/Data%20Science%20%20Unit-5%20Notes%20(1).pdf?alt=media&token=c10b3eab-e274-4016-b172-d992196f8b00" target="_blank" class="btn btn-primary" title="Download Unit 5">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3" /></svg>
+                            Download Unit 5
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="papers" class="portal-section secondary-banner">
+        <div class="container text-center">
+            <h2>Previous & Model Papers Bank</h2>
+            <p>Download structured past papers to boost your exam preparations.</p>
+            <button class="btn btn-secondary" style="margin-top: 20px;">Browse Bank</button>
+        </div>
+    </section>
+
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-col brand-col">
+                <div class="footer-logo">
+                    <img src="logo.png" alt="AI & DS Logo">
+                    <span>AI & DS Dept</span>
+                </div>
+                <p>Empowering the future of tech.</p>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <p>Viswam Engineering College (Autonomous)</p>
+                <p>Madanapalle, Andhra Pradesh</p>
+                <p>Email: aids_hod@viswam.edu.in</p>
+                <p>Phone: +91-XXXX-XXXXXX</p>
+            </div>
+            <div class="footer-col">
+                <h3>Quick Links</h3>
+                <a href="#home">Home Dashboard</a>
+                <a href="#hod">HOD Message</a>
+                <a href="#subjects">Curriculum</a>
+                <a href="#notes">Notes Portal</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Viswam Engineering College - AI & DS Department. Crafted with precision.</p>
+        </div>
+    </footer>
+
+    <!-- Notes Modal -->
+    <div id="notes-modal" class="fixed inset-0 z-[2000] hidden flex items-center justify-center bg-black/80 backdrop-blur-sm transition-opacity duration-300 opacity-0 pointer-events-none">
+        <div class="bg-[#0e192d] border border-white/10 rounded-2xl w-[95%] max-w-4xl max-h-[90vh] flex flex-col shadow-[0_0_40px_rgba(0,225,255,0.15)] overflow-hidden scale-95 transition-transform duration-300">
+            <!-- Modal Header -->
+            <div class="px-5 py-4 md:px-6 md:py-5 border-b border-white/10 flex flex-col md:flex-row justify-between items-start md:items-center bg-white/5 relative z-10 gap-4">
+                <div>
+                    <h2 id="modal-subject-title" class="text-2xl md:text-3xl font-bold text-white m-0 font-['Outfit']">Subject Name</h2>
+                    <div class="flex items-center gap-2 mt-2">
+                        <label class="relative inline-flex items-center cursor-pointer">
+                            <input type="checkbox" id="admin-mode-toggle" class="sr-only peer">
+                            <div class="w-11 h-6 bg-white/10 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-400 after:border after:rounded-full after:h-5 after:w-5 after:transition-all peer-checked:bg-[#00e1ff]"></div>
+                            <span class="ml-2 text-sm font-medium text-gray-300 flex items-center gap-1 font-['Inter']">
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="w-4 h-4 text-gray-300"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" /></svg>
+                                Admin Mode 
+                            </span>
+                        </label>
+                    </div>
+                </div>
+                <button id="close-modal" aria-label="Close modal" class="text-gray-400 hover:text-white transition-colors bg-white/5 hover:bg-white/10 rounded-lg p-2 md:self-auto self-end absolute top-4 right-5 md:right-6 cursor-pointer border-0">
+                    <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-6 h-6">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+                    </svg>
+                </button>
+            </div>
+            
+            <!-- Modal Body -->
+            <div id="units-accordion-container" class="p-4 md:p-6 overflow-y-auto flex-1 space-y-4 font-['Inter'] relative custom-scrollbar">
+                <!-- Units will be injected here by JS -->
+            </div>
+            
+            <!-- Modal Footer -->
+            <div class="p-4 bg-white/5 border-t border-white/10 text-center flex justify-center items-center gap-2">
+                <span class="text-gray-400 text-sm font-['Inter']">Notes are regularly updated by the department faculty.</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
